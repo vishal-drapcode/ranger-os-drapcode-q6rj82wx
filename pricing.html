@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pricing Plans | Affordable No-Code Solutions</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+  
+  tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: "#4F46E5",
+        secondary: "#06B6D4",
+        background: "#FFFFFF",
+        surface: "#F9FAFB",
+        text: "#111827",
+        muted: "#6B7280",
+        border: "#E5E7EB"
+      },
+      fontFamily: {"sans":["Inter","sans-serif"],"serif":["Playfair Display","serif"],"mono":["JetBrains Mono","monospace"]}
+    }
+  }
+}
+
+  </script>
+  </head>
+  <body>
+  <nav id="navbar-main" class="bg-surface shadow-md font-sans sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="index.html" class="text-2xl font-bold text-primary hover:text-secondary transition-colors duration-200">
+          Logo
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex md:items-center md:space-x-8">
+        <a href="index.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Home</a>
+        <a href="features.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Features</a>
+        <a href="templates.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Templates</a>
+        <a href="pricing.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Pricing</a>
+        <a href="use-cases.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Use Cases</a>
+        <a href="resources.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Resources</a>
+        <a href="about.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">About</a>
+        <a href="contact.html" class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-secondary transition-colors duration-200 font-medium shadow-sm">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="mobile-menu-button" type="button" class="text-text hover:text-primary focus:outline-none focus:ring-2 focus:ring-primary rounded-md p-2" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg id="menu-icon-close" class="h-6 w-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-border shadow-lg">
+    <div class="px-4 pt-2 pb-4 space-y-2">
+      <a href="index.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Home</a>
+      <a href="features.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Features</a>
+      <a href="templates.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Templates</a>
+      <a href="pricing.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Pricing</a>
+      <a href="use-cases.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Use Cases</a>
+      <a href="resources.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Resources</a>
+      <a href="about.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">About</a>
+      <a href="contact.html" class="block px-3 py-2 rounded-md bg-primary text-white hover:bg-secondary transition-colors duration-200 font-medium text-center shadow-sm">Contact</a>
+    </div>
+  </div>
+</nav>
+  <main>
+  <section id="pricing-hero" class="bg-background py-16 md:py-24">
+  <div class="container mx-auto px-4 max-w-6xl">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <!-- Left Content -->
+      <div class="space-y-6">
+        <div class="inline-block">
+          <span class="font-sans text-sm font-semibold text-primary bg-primary/10 px-4 py-2 rounded-full">
+            Simple & Transparent Pricing
+          </span>
+        </div>
+        
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-text leading-tight">
+          Plans That Grow With Your Vision
+        </h1>
+        
+        <p class="font-sans text-lg md:text-xl text-muted leading-relaxed">
+          No hidden fees. No surprises. Choose the perfect plan for your project and scale as you grow. From hobby projects to enterprise solutions, we've got you covered.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+          <a href="#pricing-tiers" class="font-sans inline-flex items-center justify-center px-8 py-3 bg-primary text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5">
+            View Plans
+            <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </a>
+          
+          <a href="#enterprise-contact" class="font-sans inline-flex items-center justify-center px-8 py-3 bg-surface text-text font-semibold rounded-lg border-2 border-border hover:border-primary transition-all duration-300">
+            Contact Sales
+          </a>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="flex flex-wrap items-center gap-6 pt-6 border-t border-border">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+            </svg>
+            <span class="font-sans text-sm text-muted">14-day free trial</span>
+          </div>
+          
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+            </svg>
+            <span class="font-sans text-sm text-muted">No credit card required</span>
+          </div>
+          
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+            </svg>
+            <span class="font-sans text-sm text-muted">Cancel anytime</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right Image -->
+      <div class="relative">
+        <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+          <img 
+            src="https://picsum.photos/seed/pricing/1200/600" 
+            alt="Pricing Plans Overview" 
+            class="w-full h-auto object-cover"
+            loading="eager"
+          />
+          
+          <!-- Floating Card Overlay -->
+          <div class="absolute bottom-6 left-6 right-6 bg-surface rounded-xl shadow-xl p-6 border border-border">
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="font-sans text-sm text-muted mb-1">Starting from</p>
+                <p class="font-serif text-3xl font-bold text-text">$0<span class="text-lg text-muted font-sans">/month</span></p>
+              </div>
+              <div class="bg-primary/10 text-primary px-4 py-2 rounded-lg">
+                <p class="font-sans text-sm font-semibold">Free Forever</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Decorative Elements -->
+        <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary/10 rounded-full blur-2xl"></div>
+        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-secondary/10 rounded-full blur-2xl"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing-tiers" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="text-center mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">
+        Choose Your Plan
+      </h2>
+      <p class="font-sans text-lg md:text-xl text-muted max-w-2xl mx-auto">
+        Start free and scale as you grow. All plans include core features with no hidden fees.
+      </p>
+    </div>
+
+    <!-- Pricing Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 max-w-7xl mx-auto">
+      
+      <!-- Free Tier -->
+      <div class="bg-surface rounded-lg shadow-lg p-6 md:p-8 border border-border flex flex-col">
+        <div class="mb-6">
+          <h3 class="font-serif text-2xl font-bold text-text mb-2">Free</h3>
+          <p class="font-sans text-sm text-muted mb-4">Perfect for hobby projects</p>
+          <div class="mb-4">
+            <span class="font-sans text-4xl font-bold text-text">$0</span>
+            <span class="font-sans text-muted">/month</span>
+          </div>
+        </div>
+        
+        <ul class="font-sans space-y-3 mb-8 flex-grow">
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">1 project</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Basic templates</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Community support</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">1GB storage</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">SSL certificate</span>
+          </li>
+        </ul>
+        
+        <button class="font-sans w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-semibold hover:bg-primary hover:text-white transition-colors duration-200">
+          Get Started
+        </button>
+      </div>
+
+      <!-- Starter Tier -->
+      <div class="bg-surface rounded-lg shadow-lg p-6 md:p-8 border border-border flex flex-col">
+        <div class="mb-6">
+          <h3 class="font-serif text-2xl font-bold text-text mb-2">Starter</h3>
+          <p class="font-sans text-sm text-muted mb-4">For growing projects</p>
+          <div class="mb-4">
+            <span class="font-sans text-4xl font-bold text-text">$19</span>
+            <span class="font-sans text-muted">/month</span>
+          </div>
+        </div>
+        
+        <ul class="font-sans space-y-3 mb-8 flex-grow">
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">5 projects</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Premium templates</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Email support</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">10GB storage</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Custom domain</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Analytics dashboard</span>
+          </li>
+        </ul>
+        
+        <button class="font-sans w-full py-3 px-6 rounded-lg bg-primary text-white font-semibold hover:opacity-90 transition-opacity duration-200">
+          Start Free Trial
+        </button>
+      </div>
+
+      <!-- Professional Tier (Featured) -->
+      <div class="bg-surface rounded-lg shadow-xl p-6 md:p-8 border-2 border-primary flex flex-col relative">
+        <div class="absolute top-0 right-0 bg-primary text-white font-sans text-xs font-semibold px-3 py-1 rounded-bl-lg rounded-tr-lg">
+          POPULAR
+        </div>
+        <div class="mb-6">
+          <h3 class="font-serif text-2xl font-bold text-text mb-2">Professional</h3>
+          <p class="font-sans text-sm text-muted mb-4">For serious businesses</p>
+          <div class="mb-4">
+            <span class="font-sans text-4xl font-bold text-text">$49</span>
+            <span class="font-sans text-muted">/month</span>
+          </div>
+        </div>
+        
+        <ul class="font-sans space-y-3 mb-8 flex-grow">
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Unlimited projects</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">All templates</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Priority support</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">100GB storage</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Advanced analytics</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">API access</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">White-label options</span>
+          </li>
+        </ul>
+        
+        <button class="font-sans w-full py-3 px-6 rounded-lg bg-primary text-white font-semibold hover:opacity-90 transition-opacity duration-200">
+          Start Free Trial
+        </button>
+      </div>
+
+      <!-- Enterprise Tier -->
+      <div class="bg-surface rounded-lg shadow-lg p-6 md:p-8 border border-border flex flex-col">
+        <div class="mb-6">
+          <h3 class="font-serif text-2xl font-bold text-text mb-2">Enterprise</h3>
+          <p class="font-sans text-sm text-muted mb-4">Custom solutions at scale</p>
+          <div class="mb-4">
+            <span class="font-sans text-4xl font-bold text-text">Custom</span>
+          </div>
+        </div>
+        
+        <ul class="font-sans space-y-3 mb-8 flex-grow">
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Everything in Pro</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Dedicated account manager</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">24/7 phone support</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Unlimited storage</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">Custom integrations</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">SLA guarantee</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+            </svg>
+            <span class="text-text">On-premise deployment</span>
+          </li>
+        </ul>
+        
+        <button class="font-sans w-full py-3 px-6 rounded-lg bg-secondary text-white font-semibold hover:opacity-90 transition-opacity duration-200">
+          Contact Sales
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Additional Info -->
+    <div class="text-center mt-12 md:mt-16">
+      <p class="font-sans text-muted">
+        All plans include a 14-day free trial. No credit card required.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing-faq" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 max-w-4xl">
+    <!-- Section Header -->
+    <div class="text-center mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">
+        Frequently Asked Questions
+      </h2>
+      <p class="font-sans text-lg text-muted max-w-2xl mx-auto">
+        Everything you need to know about our pricing and billing
+      </p>
+    </div>
+
+    <!-- FAQ Accordion -->
+    <div class="space-y-4">
+      <!-- FAQ Item 1 -->
+      <div class="faq-item bg-surface rounded-lg shadow-md overflow-hidden">
+        <button class="faq-question w-full text-left px-6 py-5 font-sans font-semibold text-text hover:bg-primary/5 transition-colors flex justify-between items-center gap-4" aria-expanded="false">
+          <span>What billing cycles do you offer?</span>
+          <svg class="faq-icon w-5 h-5 text-primary flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+          <div class="px-6 py-4 font-sans text-muted border-t border-border">
+            <p>We offer both monthly and annual billing cycles. Annual plans come with a 20% discount compared to monthly billing. You can switch between billing cycles at any time from your account settings.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 2 -->
+      <div class="faq-item bg-surface rounded-lg shadow-md overflow-hidden">
+        <button class="faq-question w-full text-left px-6 py-5 font-sans font-semibold text-text hover:bg-primary/5 transition-colors flex justify-between items-center gap-4" aria-expanded="false">
+          <span>What is your refund policy?</span>
+          <svg class="faq-icon w-5 h-5 text-primary flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+          <div class="px-6 py-4 font-sans text-muted border-t border-border">
+            <p>We offer a 30-day money-back guarantee on all paid plans. If you're not satisfied with our service, contact our support team within 30 days of your purchase for a full refund, no questions asked.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 3 -->
+      <div class="faq-item bg-surface rounded-lg shadow-md overflow-hidden">
+        <button class="faq-question w-full text-left px-6 py-5 font-sans font-semibold text-text hover:bg-primary/5 transition-colors flex justify-between items-center gap-4" aria-expanded="false">
+          <span>Can I upgrade or downgrade my plan?</span>
+          <svg class="faq-icon w-5 h-5 text-primary flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+          <div class="px-6 py-4 font-sans text-muted border-t border-border">
+            <p>Yes, you can upgrade or downgrade your plan at any time. When upgrading, you'll be charged a prorated amount for the remainder of your billing cycle. When downgrading, the change will take effect at the start of your next billing cycle, and you'll retain access to your current plan features until then.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 4 -->
+      <div class="faq-item bg-surface rounded-lg shadow-md overflow-hidden">
+        <button class="faq-question w-full text-left px-6 py-5 font-sans font-semibold text-text hover:bg-primary/5 transition-colors flex justify-between items-center gap-4" aria-expanded="false">
+          <span>Do you offer custom enterprise plans?</span>
+          <svg class="faq-icon w-5 h-5 text-primary flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+          <div class="px-6 py-4 font-sans text-muted border-t border-border">
+            <p>Absolutely! We offer custom enterprise plans tailored to your organization's specific needs. This includes custom feature development, dedicated support, SLA guarantees, and volume pricing. Contact our sales team to discuss your requirements and get a personalized quote.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 5 -->
+      <div class="faq-item bg-surface rounded-lg shadow-md overflow-hidden">
+        <button class="faq-question w-full text-left px-6 py-5 font-sans font-semibold text-text hover:bg-primary/5 transition-colors flex justify-between items-center gap-4" aria-expanded="false">
+          <span>What payment methods do you accept?</span>
+          <svg class="faq-icon w-5 h-5 text-primary flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+          <div class="px-6 py-4 font-sans text-muted border-t border-border">
+            <p>We accept all major credit cards (Visa, MasterCard, American Express, Discover), PayPal, and bank transfers for enterprise customers. All payments are processed securely through our payment partners with industry-standard encryption.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 6 -->
+      <div class="faq-item bg-surface rounded-lg shadow-md overflow-hidden">
+        <button class="faq-question w-full text-left px-6 py-5 font-sans font-semibold text-text hover:bg-primary/5 transition-colors flex justify-between items-center gap-4" aria-expanded="false">
+          <span>Is the Free plan really free forever?</span>
+          <svg class="faq-icon w-5 h-5 text-primary flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+          <div class="px-6 py-4 font-sans text-muted border-t border-border">
+            <p>Yes! Our Free plan is completely free with no time limits. It's perfect for hobby projects and trying out our platform. You can use it as long as you want, and upgrade to a paid plan only when you need more features or higher limits.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="enterprise-contact" class="py-16 md:py-24 bg-primary">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <!-- Heading -->
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+        Need a Custom Enterprise Solution?
+      </h2>
+      
+      <!-- Description -->
+      <p class="font-sans text-lg md:text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+        Our enterprise plans offer unlimited scalability, dedicated support, custom integrations, and SLA guarantees tailored to your organization's needs.
+      </p>
+      
+      <!-- Features Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10 max-w-3xl mx-auto">
+        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+          <div class="font-sans text-white/90 text-sm font-medium">Custom Integrations</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+          <div class="font-sans text-white/90 text-sm font-medium">Dedicated Support</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+          <div class="font-sans text-white/90 text-sm font-medium">SLA Guarantees</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+          <div class="font-sans text-white/90 text-sm font-medium">Unlimited Scale</div>
+        </div>
+      </div>
+      
+      <!-- CTA Button -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="#contact" class="font-sans inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-lg bg-white text-primary hover:bg-white/90 transition-colors duration-200 shadow-lg w-full sm:w-auto">
+          Contact Sales Team
+        </a>
+        <a href="mailto:sales@example.com" class="font-sans inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-lg bg-transparent text-white border-2 border-white hover:bg-white/10 transition-colors duration-200 w-full sm:w-auto">
+          Email Us Directly
+        </a>
+      </div>
+      
+      <!-- Additional Info -->
+      <p class="font-sans text-sm text-white/70 mt-8">
+        Trusted by Fortune 500 companies worldwide • Response within 24 hours
+      </p>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer id="site-footer" class="bg-surface border-t border-border font-sans">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Main Footer Content -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+      <!-- Company Info -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Company</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="about.html" class="text-muted hover:text-primary transition-colors">About</a>
+          </li>
+          <li>
+            <a href="contact.html" class="text-muted hover:text-primary transition-colors">Contact</a>
+          </li>
+          <li>
+            <a href="resources.html" class="text-muted hover:text-primary transition-colors">Resources</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Product Links -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Product</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="features.html" class="text-muted hover:text-primary transition-colors">Features</a>
+          </li>
+          <li>
+            <a href="templates.html" class="text-muted hover:text-primary transition-colors">Templates</a>
+          </li>
+          <li>
+            <a href="pricing.html" class="text-muted hover:text-primary transition-colors">Pricing</a>
+          </li>
+          <li>
+            <a href="use-cases.html" class="text-muted hover:text-primary transition-colors">Use Cases</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Contact</h3>
+        <ul class="space-y-2">
+          <li class="text-muted">
+            <span class="block">Email:</span>
+            <a href="mailto:info@example.com" class="hover:text-primary transition-colors">info@example.com</a>
+          </li>
+          <li class="text-muted">
+            <span class="block">Phone:</span>
+            <a href="tel:+1234567890" class="hover:text-primary transition-colors">+1 (234) 567-890</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Follow Us</h3>
+        <div class="flex space-x-4">
+          <a href="#" aria-label="Facebook" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 border-t border-border">
+      <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+        <p class="text-muted text-sm">
+          &copy; 2024 Your Company. All rights reserved.
+        </p>
+        <div class="flex space-x-6">
+          <a href="#" class="text-muted hover:text-primary text-sm transition-colors">Privacy Policy</a>
+          <a href="#" class="text-muted hover:text-primary text-sm transition-colors">Terms of Service</a>
+          <a href="#" class="text-muted hover:text-primary text-sm transition-colors">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+  <script>
+  (function() {
+  const navbar = document.getElementById('navbar-main');
+  if (!navbar) return;
+
+  const menuButton = navbar.querySelector('#mobile-menu-button');
+  const mobileMenu = navbar.querySelector('#mobile-menu');
+  const menuIconOpen = navbar.querySelector('#menu-icon-open');
+  const menuIconClose = navbar.querySelector('#menu-icon-close');
+
+  if (!menuButton || !mobileMenu || !menuIconOpen || !menuIconClose) return;
+
+  menuButton.addEventListener('click', function() {
+    const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+    
+    // Toggle menu visibility
+    mobileMenu.classList.toggle('hidden');
+    
+    // Toggle icons
+    menuIconOpen.classList.toggle('hidden');
+    menuIconClose.classList.toggle('hidden');
+    
+    // Update aria-expanded
+    menuButton.setAttribute('aria-expanded', !isExpanded);
+  });
+})();
+
+(function() {
+  const section = document.getElementById('pricing-faq');
+  if (!section) return;
+
+  const faqItems = section.querySelectorAll('.faq-item');
+
+  faqItems.forEach(item => {
+    const question = item.querySelector('.faq-question');
+    const answer = item.querySelector('.faq-answer');
+    const icon = item.querySelector('.faq-icon');
+
+    if (!question || !answer || !icon) return;
+
+    question.addEventListener('click', () => {
+      const isExpanded = question.getAttribute('aria-expanded') === 'true';
+
+      // Close all other items
+      faqItems.forEach(otherItem => {
+        if (otherItem !== item) {
+          const otherQuestion = otherItem.querySelector('.faq-question');
+          const otherAnswer = otherItem.querySelector('.faq-answer');
+          const otherIcon = otherItem.querySelector('.faq-icon');
+          
+          if (otherQuestion && otherAnswer && otherIcon) {
+            otherQuestion.setAttribute('aria-expanded', 'false');
+            otherAnswer.style.maxHeight = '0';
+            otherIcon.style.transform = 'rotate(0deg)';
+          }
+        }
+      });
+
+      // Toggle current item
+      if (isExpanded) {
+        question.setAttribute('aria-expanded', 'false');
+        answer.style.maxHeight = '0';
+        icon.style.transform = 'rotate(0deg)';
+      } else {
+        question.setAttribute('aria-expanded', 'true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        icon.style.transform = 'rotate(180deg)';
+      }
+    });
+  });
+})();
+  </script>
+  </body>
+  </html>
