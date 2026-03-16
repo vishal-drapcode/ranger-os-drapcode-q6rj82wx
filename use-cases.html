@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Use Cases | What You Can Build</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+  
+  tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: "#4F46E5",
+        secondary: "#06B6D4",
+        background: "#FFFFFF",
+        surface: "#F9FAFB",
+        text: "#111827",
+        muted: "#6B7280",
+        border: "#E5E7EB"
+      },
+      fontFamily: {"sans":["Inter","sans-serif"],"serif":["Playfair Display","serif"],"mono":["JetBrains Mono","monospace"]}
+    }
+  }
+}
+
+  </script>
+  </head>
+  <body>
+  <nav id="navbar-main" class="bg-surface shadow-md font-sans sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="index.html" class="text-2xl font-bold text-primary hover:text-secondary transition-colors duration-200">
+          Logo
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex md:items-center md:space-x-8">
+        <a href="index.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Home</a>
+        <a href="features.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Features</a>
+        <a href="templates.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Templates</a>
+        <a href="pricing.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Pricing</a>
+        <a href="use-cases.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Use Cases</a>
+        <a href="resources.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">Resources</a>
+        <a href="about.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">About</a>
+        <a href="contact.html" class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-secondary transition-colors duration-200 font-medium shadow-sm">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="mobile-menu-button" type="button" class="text-text hover:text-primary focus:outline-none focus:ring-2 focus:ring-primary rounded-md p-2" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg id="menu-icon-close" class="h-6 w-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-border shadow-lg">
+    <div class="px-4 pt-2 pb-4 space-y-2">
+      <a href="index.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Home</a>
+      <a href="features.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Features</a>
+      <a href="templates.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Templates</a>
+      <a href="pricing.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Pricing</a>
+      <a href="use-cases.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Use Cases</a>
+      <a href="resources.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">Resources</a>
+      <a href="about.html" class="block px-3 py-2 rounded-md text-text hover:bg-background hover:text-primary transition-colors duration-200 font-medium">About</a>
+      <a href="contact.html" class="block px-3 py-2 rounded-md bg-primary text-white hover:bg-secondary transition-colors duration-200 font-medium text-center shadow-sm">Contact</a>
+    </div>
+  </div>
+</nav>
+  <main>
+  <section id="use-cases-hero" class="relative bg-background py-20 md:py-32">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Text Content -->
+      <div class="order-2 lg:order-1">
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-text mb-6">
+          What You Can Build
+        </h1>
+        <p class="font-sans text-lg md:text-xl text-muted mb-8 leading-relaxed">
+          From business tools to marketplaces, community platforms to productivity apps—discover the endless possibilities of what you can create on our platform.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#business-apps" class="font-sans inline-flex items-center justify-center px-8 py-3 bg-primary text-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+            Explore Use Cases
+          </a>
+          <a href="#case-studies" class="font-sans inline-flex items-center justify-center px-8 py-3 bg-surface text-text border border-border rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+            View Case Studies
+          </a>
+        </div>
+        
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-6 mt-12 pt-12 border-t border-border">
+          <div>
+            <div class="font-serif text-3xl md:text-4xl font-bold text-primary mb-2">500+</div>
+            <div class="font-sans text-sm text-muted">Apps Built</div>
+          </div>
+          <div>
+            <div class="font-serif text-3xl md:text-4xl font-bold text-primary mb-2">50+</div>
+            <div class="font-sans text-sm text-muted">Industries</div>
+          </div>
+          <div>
+            <div class="font-serif text-3xl md:text-4xl font-bold text-primary mb-2">100K+</div>
+            <div class="font-sans text-sm text-muted">End Users</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Image -->
+      <div class="order-1 lg:order-2">
+        <div class="relative rounded-2xl overflow-hidden shadow-xl">
+          <img 
+            src="https://picsum.photos/seed/use-cases/1200/600" 
+            alt="Use Cases Overview" 
+            class="w-full h-auto object-cover"
+          />
+          <!-- Overlay gradient for visual depth -->
+          <div class="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent pointer-events-none"></div>
+        </div>
+        
+        <!-- Floating cards for visual interest -->
+        <div class="hidden lg:block absolute -bottom-6 -left-6 bg-surface border border-border rounded-lg shadow-lg p-4 max-w-xs">
+          <div class="flex items-start gap-3">
+            <div class="flex-shrink-0 w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="font-sans text-sm font-semibold text-text">Fast Development</div>
+              <div class="font-sans text-xs text-muted">Build in days, not months</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="business-apps" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">
+        Business Applications
+      </h2>
+      <p class="font-sans text-lg md:text-xl text-muted">
+        Build powerful internal tools and business management systems tailored to your workflow
+      </p>
+    </div>
+
+    <!-- Use Cases Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto">
+      
+      <!-- CRM Systems -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              CRM Systems
+            </h3>
+          </div>
+        </div>
+        <p class="font-sans text-muted mb-4">
+          Manage customer relationships, track leads, monitor sales pipelines, and automate follow-ups with custom CRM solutions designed for your business needs.
+        </p>
+        <ul class="font-sans space-y-2">
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Contact & lead management</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Sales pipeline tracking</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Automated email campaigns</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Project Management -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-secondary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              Project Management Tools
+            </h3>
+          </div>
+        </div>
+        <p class="font-sans text-muted mb-4">
+          Coordinate teams, track project progress, manage tasks and deadlines, and collaborate effectively with custom project management platforms.
+        </p>
+        <ul class="font-sans space-y-2">
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Task assignment & tracking</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Timeline & milestone views</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Team collaboration features</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Inventory Management -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              Inventory Management
+            </h3>
+          </div>
+        </div>
+        <p class="font-sans text-muted mb-4">
+          Track stock levels, manage suppliers, automate reordering, and gain real-time visibility into your inventory across multiple locations.
+        </p>
+        <ul class="font-sans space-y-2">
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Real-time stock tracking</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Automated reorder alerts</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Multi-location support</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Internal Dashboards -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-secondary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              Internal Dashboards
+            </h3>
+          </div>
+        </div>
+        <p class="font-sans text-muted mb-4">
+          Visualize key metrics, monitor business performance, and make data-driven decisions with custom analytics dashboards tailored to your KPIs.
+        </p>
+        <ul class="font-sans space-y-2">
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Custom KPI tracking</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Real-time data visualization</span>
+          </li>
+          <li class="flex items-start text-text">
+            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <span>Customizable reports</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Call to Action -->
+    <div class="mt-12 md:mt-16 text-center">
+      <p class="font-sans text-lg text-muted mb-6">
+        Ready to build your custom business application?
+      </p>
+      <a href="#" class="inline-block font-sans bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity duration-200">
+        Get Started
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="marketplace-apps" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <!-- Section Header -->
+      <div class="text-center mb-12 md:mb-16">
+        <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">
+          Marketplace & E-Commerce Apps
+        </h2>
+        <p class="font-sans text-lg md:text-xl text-muted max-w-3xl mx-auto">
+          Build powerful online stores, rental marketplaces, and service booking platforms that scale with your business
+        </p>
+      </div>
+
+      <!-- Use Cases Grid -->
+      <div class="grid md:grid-cols-3 gap-6 lg:gap-8 mb-12">
+        <!-- E-commerce Stores -->
+        <div class="bg-surface rounded-lg p-6 lg:p-8 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            E-Commerce Stores
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            Create full-featured online stores with product catalogs, shopping carts, payment processing, and order management.
+          </p>
+          <ul class="font-sans text-sm text-muted space-y-2">
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Product inventory management</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Secure payment integration</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Customer accounts & wishlists</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Order tracking & notifications</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Rental Marketplaces -->
+        <div class="bg-surface rounded-lg p-6 lg:p-8 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            Rental Marketplaces
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            Launch peer-to-peer rental platforms for properties, vehicles, equipment, or any rentable assets.
+          </p>
+          <ul class="font-sans text-sm text-muted space-y-2">
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Availability calendar & booking</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>User reviews & ratings</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Messaging between users</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Payment escrow & payouts</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Service Booking -->
+        <div class="bg-surface rounded-lg p-6 lg:p-8 shadow-md hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            Service Booking Platforms
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            Build appointment scheduling systems for salons, consultants, healthcare providers, and service professionals.
+          </p>
+          <ul class="font-sans text-sm text-muted space-y-2">
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Real-time availability scheduling</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Automated reminders & confirmations</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Service provider profiles</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <span>Payment & deposit handling</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Key Features Section -->
+      <div class="bg-surface rounded-lg p-8 lg:p-12 shadow-md">
+        <h3 class="font-serif text-2xl md:text-3xl font-bold text-text mb-6 text-center">
+          Built-In Marketplace Features
+        </h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
+              </svg>
+            </div>
+            <h4 class="font-sans font-semibold text-text mb-2">Payment Processing</h4>
+            <p class="font-sans text-sm text-muted">Integrated payment gateways with secure transactions</p>
+          </div>
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary bg-opacity-10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+              </svg>
+            </div>
+            <h4 class="font-sans font-semibold text-text mb-2">Advanced Search</h4>
+            <p class="font-sans text-sm text-muted">Powerful filtering and search capabilities</p>
+          </div>
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+              </svg>
+            </div>
+            <h4 class="font-sans font-semibold text-text mb-2">User Management</h4>
+            <p class="font-sans text-sm text-muted">Buyer and seller accounts with profiles</p>
+          </div>
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary bg-opacity-10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+              </svg>
+            </div>
+            <h4 class="font-sans font-semibold text-text mb-2">Analytics Dashboard</h4>
+            <p class="font-sans text-sm text-muted">Track sales, bookings, and performance</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="text-center mt-12">
+        <a href="#" class="inline-block bg-primary text-white font-sans font-semibold px-8 py-4 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+          Start Building Your Marketplace
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="community-apps" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">
+        Community & Social Apps
+      </h2>
+      <p class="font-sans text-lg md:text-xl text-muted">
+        Build engaging platforms that bring people together. Create vibrant communities, foster meaningful connections, and enable collaboration at scale.
+      </p>
+    </div>
+
+    <!-- Use Cases Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto">
+      <!-- Social Networks -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              Social Networks
+            </h3>
+            <p class="font-sans text-muted mb-4">
+              Create custom social platforms with user profiles, feeds, messaging, and content sharing capabilities.
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>User profiles & connections</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Activity feeds & notifications</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Real-time messaging</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Forums & Discussion Boards -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-secondary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              Forums & Discussion Boards
+            </h3>
+            <p class="font-sans text-muted mb-4">
+              Build threaded discussion platforms with categories, moderation tools, and rich content support.
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Threaded conversations</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Moderation & permissions</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Search & tagging system</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Membership Sites -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              Membership Sites
+            </h3>
+            <p class="font-sans text-muted mb-4">
+              Launch exclusive member-only platforms with gated content, subscription tiers, and member benefits.
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Tiered membership levels</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Exclusive content access</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Payment & subscription management</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Directory Listings -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-secondary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-2">
+              Directory Listings
+            </h3>
+            <p class="font-sans text-muted mb-4">
+              Create searchable directories for businesses, professionals, resources, or any categorized content.
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Advanced search & filters</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Ratings & reviews</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Map integration & location-based search</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="mt-12 md:mt-16 text-center">
+      <div class="bg-surface rounded-lg shadow-md p-8 md:p-12 max-w-4xl mx-auto">
+        <h3 class="font-serif text-2xl md:text-3xl font-bold text-text mb-4">
+          Ready to Build Your Community?
+        </h3>
+        <p class="font-sans text-lg text-muted mb-6 max-w-2xl mx-auto">
+          Start creating engaging community experiences today. No coding required to get started.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <button class="font-sans px-8 py-3 bg-primary text-white rounded-lg font-semibold hover:opacity-90 transition-opacity duration-200">
+            Get Started Free
+          </button>
+          <button class="font-sans px-8 py-3 bg-surface text-text border-2 border-border rounded-lg font-semibold hover:bg-background transition-colors duration-200">
+            View Examples
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="productivity-apps" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl text-text mb-4">
+        Productivity Apps
+      </h2>
+      <p class="font-sans text-lg md:text-xl text-muted">
+        Build powerful tools that help teams and individuals work smarter, collaborate better, and automate their workflows
+      </p>
+    </div>
+
+    <!-- Use Cases Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto">
+      <!-- Task Managers -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl text-text mb-2">Task Managers</h3>
+            <p class="font-sans text-muted mb-4">
+              Create intuitive task management systems with custom workflows, priorities, and team assignments
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Kanban boards & list views</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Due dates & reminders</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Progress tracking & analytics</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Note-Taking Apps -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-secondary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl text-text mb-2">Note-Taking Apps</h3>
+            <p class="font-sans text-muted mb-4">
+              Build rich note-taking experiences with organization, search, and collaboration features
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Rich text editing & formatting</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Tags, folders & nested organization</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Full-text search & linking</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collaboration Tools -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl text-text mb-2">Collaboration Tools</h3>
+            <p class="font-sans text-muted mb-4">
+              Enable seamless teamwork with real-time collaboration, communication, and file sharing
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Team workspaces & channels</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Document sharing & co-editing</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-primary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Comments & notifications</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workflow Automation -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8">
+        <div class="flex items-start mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-secondary rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
+          </div>
+          <div class="ml-4 flex-1">
+            <h3 class="font-serif text-xl md:text-2xl text-text mb-2">Workflow Automation</h3>
+            <p class="font-sans text-muted mb-4">
+              Streamline repetitive tasks and create automated workflows that save time and reduce errors
+            </p>
+            <ul class="font-sans text-sm text-muted space-y-2">
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Custom triggers & actions</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Multi-step automation flows</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-5 h-5 text-secondary mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Integration with external tools</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="mt-12 md:mt-16 text-center">
+      <div class="bg-surface rounded-lg shadow-md p-8 md:p-12 max-w-4xl mx-auto">
+        <h3 class="font-serif text-2xl md:text-3xl text-text mb-4">
+          Ready to Build Your Productivity App?
+        </h3>
+        <p class="font-sans text-lg text-muted mb-6 max-w-2xl mx-auto">
+          Start creating powerful productivity tools that help teams work more efficiently and achieve their goals faster
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#" class="inline-block font-sans px-8 py-3 bg-primary text-white rounded-lg hover:opacity-90 transition-opacity duration-200">
+            Get Started
+          </a>
+          <a href="#" class="inline-block font-sans px-8 py-3 bg-surface text-text border-2 border-border rounded-lg hover:border-primary transition-colors duration-200">
+            View Examples
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="case-studies" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-text mb-4">
+        Success Stories
+      </h2>
+      <p class="font-sans text-lg md:text-xl text-muted">
+        Real-world examples of businesses and teams who built powerful applications on our platform
+      </p>
+    </div>
+
+    <!-- Case Studies Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      
+      <!-- Case Study 1 -->
+      <div class="bg-surface rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-video bg-primary/10 flex items-center justify-center">
+          <svg class="w-16 h-16 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+          </svg>
+        </div>
+        <div class="p-6">
+          <div class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-sans font-semibold rounded-full mb-3">
+            Business Apps
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            TechCorp CRM
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            A mid-sized tech company built a custom CRM to manage 10,000+ customer relationships, reducing response time by 60%.
+          </p>
+          <div class="flex items-center justify-between">
+            <div class="font-sans text-sm text-muted">
+              <span class="font-semibold text-text">500+</span> users
+            </div>
+            <button class="font-sans text-primary font-semibold hover:underline">
+              Read More →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 2 -->
+      <div class="bg-surface rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-video bg-secondary/10 flex items-center justify-center">
+          <svg class="w-16 h-16 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+          </svg>
+        </div>
+        <div class="p-6">
+          <div class="inline-block px-3 py-1 bg-secondary/10 text-secondary text-xs font-sans font-semibold rounded-full mb-3">
+            Marketplace
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            LocalCraft Market
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            An artisan marketplace connecting local creators with customers, processing $2M+ in transactions annually.
+          </p>
+          <div class="flex items-center justify-between">
+            <div class="font-sans text-sm text-muted">
+              <span class="font-semibold text-text">2,000+</span> sellers
+            </div>
+            <button class="font-sans text-primary font-semibold hover:underline">
+              Read More →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 3 -->
+      <div class="bg-surface rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-video bg-primary/10 flex items-center justify-center">
+          <svg class="w-16 h-16 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+          </svg>
+        </div>
+        <div class="p-6">
+          <div class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-sans font-semibold rounded-full mb-3">
+            Community
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            FitnessTribe Network
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            A fitness community platform with member profiles, workout sharing, and group challenges that grew to 50K members.
+          </p>
+          <div class="flex items-center justify-between">
+            <div class="font-sans text-sm text-muted">
+              <span class="font-semibold text-text">50K+</span> members
+            </div>
+            <button class="font-sans text-primary font-semibold hover:underline">
+              Read More →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 4 -->
+      <div class="bg-surface rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-video bg-secondary/10 flex items-center justify-center">
+          <svg class="w-16 h-16 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="p-6">
+          <div class="inline-block px-3 py-1 bg-secondary/10 text-secondary text-xs font-sans font-semibold rounded-full mb-3">
+            Productivity
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            TaskFlow Pro
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            A project management tool built for remote teams, helping 200+ companies streamline their workflows and boost productivity.
+          </p>
+          <div class="flex items-center justify-between">
+            <div class="font-sans text-sm text-muted">
+              <span class="font-semibold text-text">5,000+</span> teams
+            </div>
+            <button class="font-sans text-primary font-semibold hover:underline">
+              Read More →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 5 -->
+      <div class="bg-surface rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-video bg-primary/10 flex items-center justify-center">
+          <svg class="w-16 h-16 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+          </svg>
+        </div>
+        <div class="p-6">
+          <div class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-sans font-semibold rounded-full mb-3">
+            Marketplace
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            BookMySpace
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            A venue booking platform connecting event organizers with unique spaces, facilitating 10,000+ bookings per year.
+          </p>
+          <div class="flex items-center justify-between">
+            <div class="font-sans text-sm text-muted">
+              <span class="font-semibold text-text">800+</span> venues
+            </div>
+            <button class="font-sans text-primary font-semibold hover:underline">
+              Read More →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 6 -->
+      <div class="bg-surface rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-video bg-secondary/10 flex items-center justify-center">
+          <svg class="w-16 h-16 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+          </svg>
+        </div>
+        <div class="p-6">
+          <div class="inline-block px-3 py-1 bg-secondary/10 text-secondary text-xs font-sans font-semibold rounded-full mb-3">
+            Business Apps
+          </div>
+          <h3 class="font-serif text-xl md:text-2xl font-bold text-text mb-3">
+            InventoryHub
+          </h3>
+          <p class="font-sans text-muted mb-4">
+            A warehouse management system tracking inventory across 50+ locations, reducing stock discrepancies by 85%.
+          </p>
+          <div class="flex items-center justify-between">
+            <div class="font-sans text-sm text-muted">
+              <span class="font-semibold text-text">50+</span> locations
+            </div>
+            <button class="font-sans text-primary font-semibold hover:underline">
+              Read More →
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA Section -->
+    <div class="mt-16 text-center">
+      <div class="bg-surface rounded-lg shadow-md p-8 md:p-12 max-w-3xl mx-auto">
+        <h3 class="font-serif text-2xl md:text-3xl font-bold text-text mb-4">
+          Ready to Build Your Success Story?
+        </h3>
+        <p class="font-sans text-lg text-muted mb-6">
+          Join thousands of businesses who have transformed their ideas into powerful applications.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <button class="font-sans px-8 py-3 bg-primary text-white rounded-lg font-semibold hover:opacity-90 transition-opacity">
+            Start Building
+          </button>
+          <button class="font-sans px-8 py-3 bg-surface text-text border-2 border-border rounded-lg font-semibold hover:bg-background transition-colors">
+            View All Case Studies
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer id="site-footer" class="bg-surface border-t border-border font-sans">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Main Footer Content -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+      <!-- Company Info -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Company</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="about.html" class="text-muted hover:text-primary transition-colors">About</a>
+          </li>
+          <li>
+            <a href="contact.html" class="text-muted hover:text-primary transition-colors">Contact</a>
+          </li>
+          <li>
+            <a href="resources.html" class="text-muted hover:text-primary transition-colors">Resources</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Product Links -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Product</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="features.html" class="text-muted hover:text-primary transition-colors">Features</a>
+          </li>
+          <li>
+            <a href="templates.html" class="text-muted hover:text-primary transition-colors">Templates</a>
+          </li>
+          <li>
+            <a href="pricing.html" class="text-muted hover:text-primary transition-colors">Pricing</a>
+          </li>
+          <li>
+            <a href="use-cases.html" class="text-muted hover:text-primary transition-colors">Use Cases</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Contact</h3>
+        <ul class="space-y-2">
+          <li class="text-muted">
+            <span class="block">Email:</span>
+            <a href="mailto:info@example.com" class="hover:text-primary transition-colors">info@example.com</a>
+          </li>
+          <li class="text-muted">
+            <span class="block">Phone:</span>
+            <a href="tel:+1234567890" class="hover:text-primary transition-colors">+1 (234) 567-890</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Follow Us</h3>
+        <div class="flex space-x-4">
+          <a href="#" aria-label="Facebook" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="text-muted hover:text-primary transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 border-t border-border">
+      <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+        <p class="text-muted text-sm">
+          &copy; 2024 Your Company. All rights reserved.
+        </p>
+        <div class="flex space-x-6">
+          <a href="#" class="text-muted hover:text-primary text-sm transition-colors">Privacy Policy</a>
+          <a href="#" class="text-muted hover:text-primary text-sm transition-colors">Terms of Service</a>
+          <a href="#" class="text-muted hover:text-primary text-sm transition-colors">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+  <script>
+  (function() {
+  const navbar = document.getElementById('navbar-main');
+  if (!navbar) return;
+
+  const menuButton = navbar.querySelector('#mobile-menu-button');
+  const mobileMenu = navbar.querySelector('#mobile-menu');
+  const menuIconOpen = navbar.querySelector('#menu-icon-open');
+  const menuIconClose = navbar.querySelector('#menu-icon-close');
+
+  if (!menuButton || !mobileMenu || !menuIconOpen || !menuIconClose) return;
+
+  menuButton.addEventListener('click', function() {
+    const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+    
+    // Toggle menu visibility
+    mobileMenu.classList.toggle('hidden');
+    
+    // Toggle icons
+    menuIconOpen.classList.toggle('hidden');
+    menuIconClose.classList.toggle('hidden');
+    
+    // Update aria-expanded
+    menuButton.setAttribute('aria-expanded', !isExpanded);
+  });
+})();
+  </script>
+  </body>
+  </html>
